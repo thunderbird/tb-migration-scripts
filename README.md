@@ -64,7 +64,7 @@ $ ./scripts/migration.sh wet-run current-branch
 ```
 
 > [!CAUTION]
-> The script assumes your local clone of `firefox-l10n` is already on the
+> The script assumes your local clone of `thunderbird-l10n` is already on the
 > correct branch, and that the value of `push.default` in Git’s configuration
 > allows to push without an explicit remote or branch if you have not created
 > a new branch.
