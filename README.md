@@ -30,9 +30,7 @@ In order to run a migration, the recipe needs to be available in the `recipes`
 folder. The script will look for any Python (`.py`) file starting with `bug_`,
 allowing to run multiple recipes in one execution.
 
-After running the migration, recipes need to be moved in one of the `tb`
-subfolders. For example, if the migration landed in Thunderbird 109, recipes need to
-be moved to `tb109`.
+After running the migration, recipes need to be moved into `python/l10n/tb_fluent_migrations/completed/` in `comm-central`.
 
 The `no_train` folder is used for recipes that never landed in
 `comm-central`.
